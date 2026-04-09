@@ -1,0 +1,46 @@
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.barra-de-navegacion-principal-personalizada {
+  background-color: #212529;
+}
+
+.nombre-principal-de-la-tienda {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+.texto-descriptivo-del-carrito-en-navbar {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.insignia-de-cantidad-de-productos-en-carrito {
+  background-color: #ffc107;
+  color: #212529;
+  font-size: 0.9rem;
+}
+
+.encabezado-principal-de-la-tienda {
+  background: linear-gradient(135deg, #fff3cd, #ffe69c);
+}
+
+.tarjeta-visual-de-producto {
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta-visual-de-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.08);
+}
+
+.boton-agregar-producto-al-carrito {
+  font-weight: 600;
+}
+
+.contenedor-visual-del-carrito-de-compras {
+  border: none;
+}
